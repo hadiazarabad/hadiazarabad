@@ -25,6 +25,6 @@ I build reproducible computational biology workflows and models across single-ce
 - Code that can be reused by other researchers
 
 ## Contact
-- Email: hadiazarabad@gmail.com
-- LinkedIn: https://www.linkedin.com/in/hadiazarabad/
+- Email: mhazarabad@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mhazarabad/
 - Location: Pisa, Italy
